@@ -4,7 +4,7 @@
 
 > The source code is private because this is a running product. This page explains what it does and how it is built. I'm happy to walk through the code in an interview.
 
-![Writing one post for several platforms](docs/composer-en.webp)
+![Posthex dashboard](docs/dashboard.webp)
 
 ## What it does
 
@@ -17,7 +17,17 @@
 - English and Turkish interface
 - Free and paid plans, with subscriptions handled by Paddle
 
-![Monthly calendar](docs/calendar-en.webp)
+## Screens
+
+**Write once, preview per platform, then schedule**
+
+![New post screen with account selection, preview and scheduling](docs/composer.webp)
+
+**See the whole month and drag posts to another day**
+
+![Monthly calendar with scheduled and published posts](docs/calendar.webp)
+
+<sub>Screenshots show the real interface with sample data.</sub>
 
 ## Built with
 
